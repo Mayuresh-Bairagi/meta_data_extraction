@@ -1,0 +1,11 @@
+transformers
+datasets
+peft
+accelerate
+bitsandbytes
+trl
+sentencepiece
+PyMuPDF
+langchain_groq
+langchain
+langchain_community
